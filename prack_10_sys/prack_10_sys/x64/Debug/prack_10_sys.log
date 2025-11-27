@@ -1,5 +1,0 @@
-﻿  prack_10_sys.cpp
-C:\Users\79126\Desktop\prack_10_sys\prack_10_sys.cpp(64,23): warning C4244: инициализация: преобразование "volatile __int64" в "long", возможна потеря данных
-C:\Users\79126\Desktop\prack_10_sys\prack_10_sys.cpp(65,19): warning C4244: инициализация: преобразование "volatile __int64" в "long", возможна потеря данных
-C:\Users\79126\Desktop\prack_10_sys\prack_10_sys.cpp(66,20): warning C4244: инициализация: преобразование "volatile __int64" в "long", возможна потеря данных
-  prack_10_sys.vcxproj -> C:\Users\79126\Desktop\prack_10_sys\x64\Debug\prack_10_sys.exe
