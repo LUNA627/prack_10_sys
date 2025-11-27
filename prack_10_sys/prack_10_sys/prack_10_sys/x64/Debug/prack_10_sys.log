@@ -1,0 +1,3 @@
+﻿  prack_10_sys.cpp
+C:\Users\LUNA\Desktop\prack_10_sys\prack_10_sys\prack_10_sys.cpp(70,22): warning C4244: инициализация: преобразование "double" в "volatile long", возможна потеря данных
+  prack_10_sys.vcxproj -> C:\Users\LUNA\Desktop\prack_10_sys\prack_10_sys\x64\Debug\prack_10_sys.exe
